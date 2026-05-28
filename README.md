@@ -97,5 +97,6 @@ Program ini menyimpan data secara **Lokal (Flat File)** di direktori yang sama d
 *   **File Handling:** `fstream` (CSV parsing & generation).
 
 ---
+<img width="288" height="260" alt="image" src="https://github.com/user-attachments/assets/ac548439-da89-4f9b-bdd7-65bcf018fa88" />
 
 ## 👨💻 Developer
